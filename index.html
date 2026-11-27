@@ -201,6 +201,7 @@ function render() {
   else if (state.screen === 'choose') app.innerHTML = chooseView();
   else if (state.screen === 'game') app.innerHTML = gameView();
   else app.innerHTML = endView();
+  if (window.extraFooter) app.insertAdjacentHTML('beforeend', window.extraFooter(state.screen));
   if (sheet) app.insertAdjacentHTML('beforeend', sheetView());
   // haakje voor de Android-app (advertenties); doet niets op de website
   if (window.onScreen) window.onScreen(state.screen, sheet);

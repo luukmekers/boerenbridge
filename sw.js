@@ -1,6 +1,6 @@
 // Zorgt dat de app ook zonder internet werkt.
-const CACHE = 'boerenbridge-v4';
-const FILES = ['./', 'index.html', 'minigames.js', 'manifest.json', 'icon.svg'];
+const CACHE = 'boerenbridge-v5';
+const FILES = ['./', 'index.html', 'minigames.js', 'manifest.json', 'icon.svg', 'icons/icon-192.png', 'icons/icon-512.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)));
